@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AsalCraft - ورود / ثبت‌نام</title>
+
+<!-- فونت انگلیسی گیمینگ -->
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+<!-- فونت فارسی Vazir -->
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v30.1.0/dist/font-face.css" rel="stylesheet" type="text/css" />
+
+<!-- CSS سایت -->
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<section class="login-section">
+    <div class="login-container">
+
+        <!-- فرم ورود -->
+        <form action="{{ url_for('login') }}" method="post">
+            <h2>ورود به AsalCraft</h2>
+            <input type="email" name="email" placeholder="ایمیل" required>
+            <input type="password" name="password" placeholder="رمز عبور" required>
+            <button type="submit">ورود</button>
+            <p>هنوز حساب ندارید؟ <a href="{{ url_for('register') }}">ثبت‌نام</a></p>
+        </form>
+
+        <!-- فرم ثبت‌نام -->
+        <form action="{{ url_for('register') }}" method="post">
+            <h2>ثبت‌نام در AsalCraft</h2>
+            <input type="text" name="username" placeholder="نام کاربری" required>
+            <input type="email" name="email" placeholder="ایمیل" required>
+            <input type="password" name="password" placeholder="رمز عبور" required>
+            <button type="submit">ثبت‌نام</button>
+            <p>قبلاً ثبت‌نام کردید؟ <a href="{{ url_for('login') }}">ورود</a></p>
+        </form>
+
+        <!-- تصویر اسکلت کنار فرم -->
+        <div class="login-image">
+            <img src="{{ url_for('static', filename='skeleton.png') }}" alt="Skeleton">
+        </div>
+    </div>
+</section>
+
+</body>
+</html>

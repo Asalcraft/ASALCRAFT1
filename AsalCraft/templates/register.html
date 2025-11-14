@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ثبت‌نام | AsalCraft</title>
+
+<!-- فونت‌ها -->
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v30.1.0/dist/font-face.css" rel="stylesheet" type="text/css" />
+
+<!-- CSS -->
+<link rel="stylesheet" href="{{ url_for('static', filename='auth.css') }}">
+</head>
+<body>
+
+<div class="auth-container">
+  <div class="auth-box">
+    <h1>ثبت‌نام در AsalCraft</h1>
+    <form method="POST" action="{{ url_for('register') }}">
+      <input type="text" name="username" placeholder="نام کاربری" required>
+      <input type="email" name="email" placeholder="ایمیل شما" required>
+      <input type="password" name="password" placeholder="رمز عبور" required>
+      <button type="submit">ثبت‌نام</button>
+    </form>
+    <p>حساب دارید؟ <a href="{{ url_for('login') }}">وارد شوید</a></p>
+  </div>
+</div>
+
+</body>
+</html>

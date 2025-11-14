@@ -1,0 +1,516 @@
+/* پایه سایت */
+body {
+    font-family: 'Vazir', sans-serif;
+    background-color: #0a0a0a;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-image: url("{{ url_for('static', filename='images/honey-bg.jpg') }}");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* هدر */
+header {
+    background: linear-gradient(135deg, #ffb300, #ff6f00);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.6);
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+    animation: spin 6s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+header h1 {
+    font-family: 'Press Start 2P', cursive;
+    color: #1b1b1b;
+    text-shadow: 2px 2px #fff;
+}
+
+header nav a {
+    text-decoration: none;
+    color: #fff;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+/* معرفی سرور */
+.intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin: 60px auto;
+    padding: 30px;
+    background: rgba(255, 179, 0, 0.1);
+    border: 2px solid #ffb300;
+    border-radius: 15px;
+    width: 80%;
+}
+
+.intro-text {
+    text-align: right;
+}
+
+.intro h2 {
+    font-family: 'Press Start 2P', cursive;
+    color: #ffeb3b;
+}
+
+.bee-img {
+    width: 200px;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+}
+
+.status.online { color: #4caf50; }
+.status.offline { color: #f44336; }
+
+.about-us {
+    background: rgba(255, 215, 0, 0.05); /* طلایی شفاف روی بک‌گراند سیاه */
+    border: 2px solid #ff0000;
+    border-radius: 15px;
+    padding: 30px 20px;
+    margin: 40px auto;
+    width: 80%;
+    color: #ffeb3b;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.2);
+}
+.about-us h2 {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    text-shadow: 0 0 5px #ffeb3b;
+}
+.about-us p {
+    font-size: 1em;
+    line-height: 1.6;
+}
+
+
+/* فروشگاه */
+.shop {
+    margin: 60px auto;
+    width: 90%;
+}
+
+.shop h2 {
+    color: #ffca28;
+    margin-bottom: 20px;
+}
+
+.shop-items {
+    display: flex; /*کارت ها روی چند ردیف تقسیم شوند*/
+    justify-content: center; 
+    flex-wrap: wrap;
+    gap: 25px; 
+}
+
+.item {
+    background: #1b1b1b;
+    border: 2px solid #ffb300;
+    border-radius: 10px;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0 5px 15px rgba(255, 179, 0, 0.3);
+
+}
+
+
+.item:hover {
+    transform: scale(1.05);
+}
+
+.item img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+button {
+    background-color: #ffb300;
+    color: #1b1b1b;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-family: 'Press Start 2P', cursive;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+.buy-button {
+    display: inline-block;
+    font-family: 'Press Start 2P', cursive;
+    padding: 12px 25px;
+    font-size: 0.9em;
+    border-radius: 8px;
+    border: 2px solid #ffeb3b;
+    background-color: #43a047;
+    color: #fff;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.buy-button:hover {
+    background-color: #ffeb3b;
+    color: #1b1b1b;
+    transform: translateY(-3px);
+}
+
+
+
+/* فوتر */
+footer {
+    margin-top: 60px;
+    background: #111;
+    padding: 20px;
+    border-top: 2px solid #ffb300;
+}
+
+.tutorial-section {
+    margin: 60px auto;
+    padding: 30px;
+    background: rgba(255, 179, 0, 0.1);
+    border: 2px solid #ffb300;
+    border-radius: 15px;
+    width: 80%;
+    text-align: center;
+}
+
+.tutorial-section h2 {
+    color: #ffeb3b;
+    margin-bottom: 15px;
+}
+
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%; /* نسبت 16:9 */
+    height: 0;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.gamemodes-section {
+    margin: 50px auto;
+    width: 80%;
+    padding: 25px;
+    background: rgba(255, 215, 0, 0.05); /* طلایی شفاف */
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(255, 230, 0, 0.2);
+}
+
+.gamemodes-section h2 {
+    font-size: 1.5em;
+    color: #ff3b3b;
+    margin-bottom: 25px;
+    text-shadow: 0 0 5px #000000;
+}
+
+.gamemodes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.gamemode-card {
+    background: rgba(255, 215, 0, 0.1);
+    border: 2px solid #ffb300;
+    border-radius: 12px;
+    width: 250px;
+    padding: 20px;
+    color: #ffeb3b;
+    text-align: center;
+}
+
+.gamemode-card h3 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.gamemode-card p {
+    font-size: 0.95em;
+    line-height: 1.4;
+}
+
+.rules-box {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #151515;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(255, 200, 0, 0.25);
+    border-right: 4px solid #ffcc33;
+    color: #fff;
+    text-align: right;
+}
+
+.rules-box h2 {
+    color: #ffcc33;
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.rules-box h3 {
+    color: #ffe680;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.rules-box ul {
+    margin-right: 20px;
+}
+
+.rules-box ul li {
+    margin: 7px 0;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+
+/* ====== BOX ====== */
+.rules-box {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #111;
+    border-radius: 18px;
+    border-right: 4px solid #ffcc33;
+    color: #fff;
+    text-align: right;
+    box-shadow: 0 0 25px rgba(255, 200, 0, 0.35);
+    animation: fadeIn 1.4s ease forwards, honeyShake 3.5s infinite ease-in-out;
+    opacity: 0;
+}
+
+/* Title */
+.rules-box h2 {
+    color: #ffcc33;
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-align: center;
+    animation: glow 2s infinite alternate;
+}
+
+/* Subtitles */
+.rules-box h3 {
+    color: #ffe680;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+/* ====== RULE ITEMS ====== */
+.rule-list li {
+    margin: 7px 0;
+    line-height: 1.7;
+    font-size: 15px;
+    opacity: 0;
+    transform: translateX(20px);
+    animation: slideIn 0.6s ease forwards;
+}
+
+.rule-list li:nth-child(1) { animation-delay: .2s; }
+.rule-list li:nth-child(2) { animation-delay: .35s; }
+.rule-list li:nth-child(3) { animation-delay: .5s; }
+.rule-list li:nth-child(4) { animation-delay: .65s; }
+
+/* ====== KEYFRAMES ====== */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 5px #ffc107; }
+    to   { text-shadow: 0 0 15px #ffea75; }
+}
+
+/* ====== SOFT SHAKE (TREMOR) ====== */
+@keyframes honeyShake {
+    0%   { transform: translateX(0); }
+    20%  { transform: translateX(1px) rotate(0.3deg); }
+    40%  { transform: translateX(-1px) rotate(-0.3deg); }
+    60%  { transform: translateX(1px) rotate(0.2deg); }
+    80%  { transform: translateX(-1px) rotate(-0.2deg); }
+    100% { transform: translateX(0); }
+}
+
+/* ====== SITE LIVE STATUS ====== */
+.site-live-box {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 25px;
+    background: rgba(20, 20, 20, 0.9);
+    border-radius: 18px;
+    border: 2px solid #ffcc33;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(255, 200, 0, 0.4);
+    animation: fadeIn 1.4s ease forwards;
+    opacity: 0;
+}
+
+/* Dot */
+.live-dot {
+    width: 18px;
+    height: 18px;
+    background: #00ff62;
+    border-radius: 50%;
+    margin: 0 auto 10px;
+    animation: pulse 1.4s infinite;
+    box-shadow: 0 0 15px #00ff62;
+}
+
+/* Title */
+.site-live-box h2 {
+    color: #ffdd44;
+    margin-bottom: 10px;
+    font-size: 26px;
+    text-shadow: 0 0 10px #ffdd44;
+    animation: glowText 2.5s infinite alternate;
+}
+
+/* Text */
+.live-text {
+    color: #ffffff;
+    font-size: 17px;
+    animation: liveBlink 2s infinite;
+}
+
+/* ====== ANIMATIONS ====== */
+
+@keyframes pulse {
+    0%   { transform: scale(1);   box-shadow: 0 0 10px #00ff62; }
+    50%  { transform: scale(1.25); box-shadow: 0 0 20px #00ff62; }
+    100% { transform: scale(1);   box-shadow: 0 0 10px #00ff62; }
+}
+
+@keyframes glowText {
+    from { text-shadow: 0 0 8px #ffda44; }
+    to   { text-shadow: 0 0 18px #ffe98a; }
+}
+
+@keyframes liveBlink {
+    0%,100% { opacity: 1; }
+    50%     { opacity: 0.55; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ====== SITE CREATOR BOX ====== */
+
+.site-live-box {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 25px;
+    text-align: center;
+
+    background: rgba(255, 200, 0, 0.12);
+    border: 2px solid #ffcc33;
+    border-radius: 18px;
+
+    /* انیمیشن ورود */
+    opacity: 0;
+    transform: translateY(20px);
+    animation: creatorFade 1.3s ease forwards;
+
+    /* شاین طلایی */
+    box-shadow: 0 0 15px rgba(255, 210, 80, 0.25);
+}
+
+/* نقطه سبز آنلاین */
+.site-live-box .live-dot {
+    width: 14px;
+    height: 14px;
+    margin: 0 auto 10px;
+    border-radius: 50%;
+    background: #28ff3a;
+
+    /* پالس نقطه */
+    animation: dotPulse 1.6s infinite ease-in-out;
+    box-shadow: 0 0 14px #28ff3a;
+}
+
+/* عنوان */
+.site-live-box h2 {
+    font-size: 26px;
+    color: #ffdd55;
+    margin: 10px 0;
+    text-shadow: 0 0 15px #ffcc33;
+
+    animation: glowCreator 2s infinite alternate;
+}
+
+/* متن "Legend_Amirr" */
+.site-live-box .live-text {
+    font-size: 20px;
+    color:  #ffcc33;
+    margin-top: 8px;
+
+    /* تکون ریز + پالس */
+    animation: creatorPulse 2.8s infinite;
+}
+
+
+/* ====== KEYFRAMES ====== */
+
+/* ورود نرم */
+@keyframes creatorFade {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* نور طلایی */
+@keyframes glowCreator {
+    from { text-shadow: 0 0 10px #ffcc33; }
+    to   { text-shadow: 0 0 25px #ffe680; }
+}
+
+/* تکون نرم متن سازنده */
+@keyframes creatorPulse {
+    0%,100% { transform: translateY(0); opacity: 1; }
+    50%     { transform: translateY(-4px); opacity: 0.85; }
+}
+
+/* پالس نقطه آنلاین */
+@keyframes dotPulse {
+    0%,100% { transform: scale(1); box-shadow: 0 0 14px hsl(52, 100%, 50%); }
+    50%     { transform: scale(1.25); box-shadow: 0 0 22px #00fc15; }
+}

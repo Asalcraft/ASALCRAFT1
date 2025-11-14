@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AsalCraft</title>
+
+<!-- فونت انگلیسی گیمینگ -->
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<!-- فونت فارسی -->
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v30.1.0/dist/font-face.css" rel="stylesheet">
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <img src="{{ url_for('static', filename='images/logo.png') }}" alt="AsalCraft Logo" class="logo">
+    <h1>AsalCraft</h1>
+    <nav>
+        <a href="#">خانه</a>
+        <a href="#">فروشگاه</a>
+        <a href="#">درباره ما</a>
+    </nav>
+</header>
+
+<section class="intro">
+    <div class="intro-text">
+        <h2><span>AsalCraft</span> </h2>
+        <p>IP : <strong>asalcraft.top</strong></p>
+        {% if server_online %}
+        <p class="status online">🟢 سرور آنلاین است</p>
+        {% else %}
+        <p class="status offline">🔴 سرور آفلاین است</p>
+        {% endif %}
+        <button>ورود به سرور</button>
+    </div>
+    <img src="{{ url_for('static', filename='images/bee.png') }}" alt="Minecraft Bee" class="bee-img">
+</section>
+
+<section class="about-us">
+    <h2> نکته </h2>
+    <p>
+نکته:زمان خرید رنک در قسمت اسم در درگاه پرداخت اسم داخل بازی و در قسمت توضیحات رنک مورد نظر و پول رو هم درست بزنید 
+    </p>
+</section>
+
+
+<section class="shop">
+    <h2>🛒 فروشگاه AsalCraft</h2>
+
+    <div class="shop-items">
+        <div class="item">
+
+
+
+            <h3>رنک PRMUM</h3>
+            <p>قیمت: 250,000 تومان</p>
+            <a href="https://donito.me/formerlymansoor" target="_blank" class="buy-button">خرید</a>
+            <img src="{{ url_for('static', filename='images/bee.png') }}" alt="PERMUM">
+
+        </div>
+                <div class="item">
+                    <h3>رنک STAN</h3>
+                    <p>قیممت90 تومان</p>
+                    <a href="https://donito.me/formerlymansoor" target="_blank" class="buy-button">خرید</a>
+                    <img src="{{ url_for('static', filename='images/l.png') }}" alt="STAN">
+
+</div>
+</section>
+
+
+</footer>
+<section class="tutorial-section">
+    <h2>🎬 آموزش سرور</h2>
+    <p>برای یادگیری نحوه اتصال و بازی در سرور، ویدیوی زیر را مشاهده کنید:</p>
+    <div class="video-container">
+        <iframe src="https://www.aparat.com/video/video/embed/videohash/sugxq9z/vt/frame" 
+                frameborder="0" allowfullscreen></iframe>
+    </div>
+</section>
+
+<footer>
+
+    <section class="gamemodes-section">
+        <h2>🎮 گیم مودهای سرور</h2>
+        <div class="gamemodes">
+            <div class="gamemode-card">
+                <h3>Prison</h3>
+                <p>یک گیم مود هیجان‌انگیز که باید منابع جمع‌آوری و ارتقا پیدا کنید.</p>
+            </div>
+            <div class="gamemode-card">
+                <h3>Survival</h3>
+                <p>گیم مود بقا با دوستان و تجربه دنیای ماینکرافت واقعی.</p>
+            </div>
+        </div>
+    </section>
+
+
+
+
+<footer>
+
+    <section id="rules" class="rules-box">
+        <h2>📜 قوانین سرور AsalCraft</h2>
+    
+        <h3>📌 قوانین عمومی</h3>
+        <ul>
+            <li>توهین، فحاشی و بی‌احترامی ممنوع است</li>
+            <li>استفاده از چیت یا هرگونه باگ ممنوع است</li>
+            <li>اسپم و تبلیغات ممنوع است</li>
+            <li>گریف و دزدی در سرور سروایول ممنوع است</li>
+        </ul>
+    
+        <h3>🟦 قوانین Helper</h3>
+        <ul>
+            <li>کمک به بازیکنان تازه‌وارد</li>
+            <li>اجازه دخالت در مدیریت کلان را ندارید</li>
+            <li>رفتار دوستانه و حرفه‌ای الزامی است</li>
+        </ul>
+    
+        <h3>🟩 قوانین Moderator</h3>
+        <ul>
+            <li> بررسی ریپورت‌ها با دقت و بدون پارتی بازی </li>
+            <li>سوءاستفاده از قدرت ممنوع است</li>
+            <li>اجرای مجازات فقط طبق قوانین</li>
+        </ul>
+    
+        <h3>🟥 قوانین Admin</h3>
+        <ul>
+            <li>مدیریت کامل سرور بدون سوءاستفاده</li>
+            <li>ورود بدون دلیل به زمین بازیکن ممنوع است</li>
+            <li>رفتار غیرحرفه‌ای باعث حذف رنک می‌شود</li>
+        </ul>
+
+        <h3> 📜 شرایط دریافت رنک استریمر و مدیا</h3>
+            <p>
+                - داشتن کانال یا صفحه فعال با محتوای مرتبط با سرور <br>
+                - درخواست رسمی از طریق فرم سایت<br>
+                - تولید محتوا با کیفیت و با رعایت احترام به بازیکنان <br>
+                -داشتن 500 فالور<br>
+        
+            </p>
+        </div>
+    </section>
+
+    </section>
+    
+    <footer>
+
+        <section class="site-live-box">
+            <div class="live-dot"></div>
+            <h2> سازنده سایت</h2>
+            <p class="live-text"> Legend_Amirr</p>
+        </section>
+        
+    <footer>
+    
+        <P>سرور ماینکرافت عسل کرفت<p>
+
+</body>
+</html>
